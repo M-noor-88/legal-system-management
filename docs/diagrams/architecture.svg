@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 830" width="1200" height="830" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<title id="t">System architecture</title><desc id="d">The staff app and client portal call Laravel routes, pass access control, reach controllers and domain services, and write to PostgreSQL and private storage. Events are queued after commit and deliver notifications.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5B6780"/></marker></defs>
+<rect x="1" y="1" width="1198" height="828" rx="16" fill="#FFFFFF" stroke="#C9D1E0"/>
+<text x="28" y="82" font-size="14" fill="#80640F" font-weight="600" text-anchor="start">Clients</text>
+<text x="28" y="247" font-size="14" fill="#80640F" font-weight="600" text-anchor="start">Routes</text>
+<text x="28" y="367" font-size="14" fill="#80640F" font-weight="600" text-anchor="start">Access</text>
+<text x="28" y="507" font-size="14" fill="#80640F" font-weight="600" text-anchor="start">HTTP</text>
+<text x="28" y="617" font-size="14" fill="#80640F" font-weight="600" text-anchor="start">Domain</text>
+<text x="28" y="752" font-size="14" fill="#80640F" font-weight="600" text-anchor="start">Data + jobs</text>
+<rect x="130" y="162" width="1050" height="508" rx="14" fill="none" stroke="#c9a227" stroke-width="1.5" stroke-dasharray="4 5"/>
+<text x="150" y="187" font-size="14" fill="#80640F" font-weight="600" text-anchor="start">Laravel 12</text>
+<rect x="150" y="40" width="495" height="76" rx="10" fill="#F5F7FB" stroke="#C9D1E0" stroke-width="1.5"/>
+<text x="397.5" y="75.0" font-size="17" fill="#111d3c" font-weight="600" text-anchor="middle">Staff app</text>
+<text x="397.5" y="97.0" font-size="14" fill="#5B6780" font-weight="400" text-anchor="middle">React 19 + TypeScript · Inertia · Arabic RTL</text>
+<rect x="665" y="40" width="495" height="76" rx="10" fill="#F5F7FB" stroke="#C9D1E0" stroke-width="1.5"/>
+<text x="912.5" y="75.0" font-size="17" fill="#111d3c" font-weight="600" text-anchor="middle">Client portal</text>
+<text x="912.5" y="97.0" font-size="14" fill="#5B6780" font-weight="400" text-anchor="middle">React 19 + TypeScript · Inertia · Arabic RTL</text>
+<rect x="150" y="204" width="495" height="72" rx="10" fill="#F5F7FB" stroke="#C9D1E0" stroke-width="1.5"/>
+<text x="397.5" y="237.0" font-size="17" fill="#111d3c" font-weight="600" text-anchor="middle">web.php</text>
+<text x="397.5" y="259.0" font-size="14" fill="#5B6780" font-weight="400" text-anchor="middle">Session guard: web → users</text>
+<rect x="665" y="204" width="495" height="72" rx="10" fill="#F5F7FB" stroke="#C9D1E0" stroke-width="1.5"/>
+<text x="912.5" y="237.0" font-size="17" fill="#111d3c" font-weight="600" text-anchor="middle">portal.php</text>
+<text x="912.5" y="259.0" font-size="14" fill="#5B6780" font-weight="400" text-anchor="middle">Session guard: client → clients</text>
+<path d="M397 116V201" fill="none" stroke="#5B6780" stroke-width="1.75" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M397 276V321" fill="none" stroke="#5B6780" stroke-width="1.75" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M912 116V201" fill="none" stroke="#5B6780" stroke-width="1.75" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M912 276V321" fill="none" stroke="#5B6780" stroke-width="1.75" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="150" y="324" width="1010" height="76" rx="10" fill="#111d3c" stroke="#111d3c" stroke-width="1.5"/>
+<text x="655.0" y="359.0" font-size="17" fill="#FFFFFF" font-weight="600" text-anchor="middle">Access control</text>
+<text x="655.0" y="381.0" font-size="14" fill="#D5DCEA" font-weight="400" text-anchor="middle">Active account · fresh password · feature flag · permission + row scope · policies</text>
+<path d="M655 400V461" fill="none" stroke="#5B6780" stroke-width="1.75" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="150" y="464" width="1010" height="72" rx="10" fill="#F5F7FB" stroke="#C9D1E0" stroke-width="1.5"/>
+<text x="655.0" y="497.0" font-size="17" fill="#111d3c" font-weight="600" text-anchor="middle">Thin controllers</text>
+<text x="655.0" y="519.0" font-size="14" fill="#5B6780" font-weight="400" text-anchor="middle">Validate input · call a service · return a shaped Inertia payload</text>
+<path d="M655 536V577" fill="none" stroke="#5B6780" stroke-width="1.75" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="150" y="580" width="300" height="70" rx="10" fill="#F5F7FB" stroke="#C9D1E0" stroke-width="1.5"/>
+<text x="300.0" y="612.0" font-size="17" fill="#111d3c" font-weight="600" text-anchor="middle">Integrity toolkit</text>
+<text x="300.0" y="634.0" font-size="14" fill="#5B6780" font-weight="400" text-anchor="middle">Row locks · transitions · numbering</text>
+<rect x="490" y="580" width="330" height="70" rx="10" fill="#111d3c" stroke="#111d3c" stroke-width="1.5"/>
+<text x="655.0" y="612.0" font-size="17" fill="#FFFFFF" font-weight="600" text-anchor="middle">Domain services</text>
+<text x="655.0" y="634.0" font-size="14" fill="#D5DCEA" font-weight="400" text-anchor="middle">Cases · Finance · Advisory …</text>
+<rect x="860" y="580" width="300" height="70" rx="10" fill="#F5F7FB" stroke="#C9D1E0" stroke-width="1.5"/>
+<text x="1010.0" y="612.0" font-size="17" fill="#111d3c" font-weight="600" text-anchor="middle">Events</text>
+<text x="1010.0" y="634.0" font-size="14" fill="#5B6780" font-weight="400" text-anchor="middle">Released after commit only</text>
+<path d="M490 615H453" fill="none" stroke="#5B6780" stroke-width="1.75" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M820 615H857" fill="none" stroke="#5B6780" stroke-width="1.75" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M250 650V711" fill="none" stroke="#5B6780" stroke-width="1.75" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M520 650V690H350V711" fill="none" stroke="#5B6780" stroke-width="1.75" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M600 650V711" fill="none" stroke="#5B6780" stroke-width="1.75" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M1050 650V711" fill="none" stroke="#5B6780" stroke-width="1.75" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="150" y="714" width="250" height="76" rx="10" fill="#F5F7FB" stroke="#C9D1E0" stroke-width="1.5"/>
+<text x="275.0" y="749.0" font-size="17" fill="#111d3c" font-weight="600" text-anchor="middle">PostgreSQL</text>
+<text x="275.0" y="771.0" font-size="14" fill="#5B6780" font-weight="400" text-anchor="middle">Data + audit trail</text>
+<rect x="420" y="714" width="250" height="76" rx="10" fill="#F5F7FB" stroke="#C9D1E0" stroke-width="1.5"/>
+<text x="545.0" y="749.0" font-size="17" fill="#111d3c" font-weight="600" text-anchor="middle">Private storage</text>
+<text x="545.0" y="771.0" font-size="14" fill="#5B6780" font-weight="400" text-anchor="middle">Permission-checked files</text>
+<rect x="690" y="714" width="215" height="76" rx="10" fill="#F5F7FB" stroke="#C9D1E0" stroke-width="1.5"/>
+<text x="797.5" y="749.0" font-size="17" fill="#111d3c" font-weight="600" text-anchor="middle">Channels</text>
+<text x="797.5" y="771.0" font-size="14" fill="#5B6780" font-weight="400" text-anchor="middle">Bell · mail · SMS · WhatsApp</text>
+<rect x="945" y="714" width="215" height="76" rx="10" fill="#F5F7FB" stroke="#C9D1E0" stroke-width="1.5"/>
+<text x="1052.5" y="749.0" font-size="17" fill="#111d3c" font-weight="600" text-anchor="middle">Queue + scheduler</text>
+<text x="1052.5" y="771.0" font-size="14" fill="#5B6780" font-weight="400" text-anchor="middle">Reminders · sweeps</text>
+<path d="M945 752H908" fill="none" stroke="#5B6780" stroke-width="1.75" stroke-linejoin="round" marker-end="url(#a)"/>
+</svg>

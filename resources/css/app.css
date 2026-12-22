@@ -1,0 +1,168 @@
+/* Arabic font — Tajawal. A plain @import must precede all other statements. */
+@import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap');
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+@source '../**/*.tsx';
+
+@theme {
+    --font-sans: 'Tajawal', 'Segoe UI', Tahoma, ui-sans-serif, system-ui, sans-serif;
+    --font-arabic: 'Tajawal', 'Segoe UI', Tahoma, ui-sans-serif, system-ui, sans-serif;
+    --color-primary: #111d3c;
+    --color-gold: #c9a227;
+
+    /* ── Shell & dashboard tokens ──────────────────────────────────────────
+       The DetailKit palette promoted to named roles. New code uses these
+       utilities (bg-navy-900, text-muted, border-line, bg-danger-soft…) instead
+       of hex literals. Status colours appear ONLY on status. */
+    --color-navy-950: #0e1830;
+    --color-navy-900: #16233f;
+    --color-navy-800: #1e2f54;
+    --color-navy-700: #27406f;
+    --color-navy-600: #34528a;
+    --color-navy-50: #eef2f8;
+    --color-navy-25: #f6f8fc;
+
+    --color-gold-700: #8f6d14;
+    --color-gold-600: #b8902a;
+    --color-gold-500: #c9a227;
+    --color-gold-400: #dbb84e;
+    --color-gold-100: #f6edd2;
+    --color-gold-50: #fbf6e6;
+
+    /* Text ramp — muted/subtle pass WCAG AA on white; faint is for icons only. */
+    --color-ink: #1c2434;
+    --color-ink-2: #3d4757;
+    --color-muted: #5b6677;
+    --color-subtle: #6b7486;
+    --color-faint: #8a94a6;
+
+    --color-line: #e3e8f0;
+    --color-line-2: #eef1f6;
+    --color-surface-2: #fafbfd;
+    --color-canvas: #f4f6fa;
+
+    /* Litigation pages (clients · cases · hearings) — the mockup kit's
+       remaining shades, named so the components never carry a hex literal. */
+    --color-line-strong: #cfd6e2;   /* hovered borders, an unticked radio */
+    --color-line-input: #d9dfe9;    /* form control borders */
+    --color-navy-100: #dbe2ee;      /* the border of a navy-50 tile */
+    --color-gold-200: #e4cf8e;      /* the border of a gold-50 surface */
+    --color-danger-line: #f0c9c9;   /* the border of a danger-soft surface */
+    --color-danger-25: #fffafa;     /* a row or cell that needs action */
+    --color-info-line: #cfe0f3;     /* the border of an info-soft banner */
+    --color-warning-line: #efd9a0;  /* the border of a warning-soft banner */
+    --color-placeholder: #a3acbb;   /* input placeholders */
+    --color-disabled: #c2c9d6;      /* a control that cannot be used */
+    --color-switch-off: #cbd2dd;    /* a switch in its OFF state */
+
+    /* Status pairs — the text tone of each clears 4.5:1 on its soft fill. */
+    --color-success: #177a54;
+    --color-success-soft: #e4f6ee;
+    --color-warning: #8a6100;
+    --color-warning-soft: #fdf3da;
+    --color-danger: #bf3b3b;
+    --color-danger-soft: #fbe7e7;
+    --color-info: #2a64a6;
+    --color-info-soft: #e6f0fb;
+
+    --shadow-card: 0 1px 2px rgba(22, 35, 63, 0.05), 0 1px 3px rgba(22, 35, 63, 0.06);
+    --shadow-pop: 0 14px 36px rgba(14, 24, 48, 0.18), 0 2px 6px rgba(14, 24, 48, 0.08);
+}
+
+/* RTL body defaults */
+body {
+    font-family: var(--font-sans);
+    direction: rtl;
+    text-align: right;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+::-webkit-scrollbar-thumb {
+    background: #d1d5db;
+    border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #9ca3af;
+}
+
+/* ── App shell ───────────────────────────────────────────────────────────── */
+
+/* The sidebar's own scroll: thin, on navy, with a soft bottom edge that tells
+   the eye the list continues. `contain` keeps a wheel at the end of the list
+   from scrolling the page behind it. */
+.app-sidebar-nav {
+    overscroll-behavior: contain;
+    scrollbar-width: thin;
+    scrollbar-color: rgba(255, 255, 255, 0.18) transparent;
+    -webkit-mask-image: linear-gradient(to bottom, #000 calc(100% - 28px), transparent);
+    mask-image: linear-gradient(to bottom, #000 calc(100% - 28px), transparent);
+}
+.app-sidebar-nav::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.16);
+}
+.app-sidebar-nav::-webkit-scrollbar-thumb:hover {
+    background: rgba(255, 255, 255, 0.28);
+}
+
+/* Letterhead double rule: a gold hairline two pixels under the header line,
+   the way a firm's printed letter paper is ruled. */
+.app-header-rule::after {
+    content: '';
+    position: absolute;
+    inset-inline: 0;
+    bottom: -4px;
+    height: 3px;
+    border-bottom: 1px solid rgba(201, 162, 39, 0.5);
+    pointer-events: none;
+}
+
+/* Khatam lattice fades — from the page's start corner, and up from the
+   sidebar's foot. The SVG itself is in Components/shell/Ornament.tsx. */
+.ornament-corner {
+    -webkit-mask-image: radial-gradient(120% 100% at 100% 0%, #000 0%, rgba(0, 0, 0, 0.55) 38%, transparent 76%);
+    mask-image: radial-gradient(120% 100% at 100% 0%, #000 0%, rgba(0, 0, 0, 0.55) 38%, transparent 76%);
+}
+.ornament-rise {
+    -webkit-mask-image: linear-gradient(to top, #000 0%, rgba(0, 0, 0, 0.5) 45%, transparent 100%);
+    mask-image: linear-gradient(to top, #000 0%, rgba(0, 0, 0, 0.5) 45%, transparent 100%);
+}
+
+/* Loading placeholder shimmer (skeletons). */
+@keyframes app-shimmer {
+    from { background-position: 200% 0; }
+    to { background-position: -200% 0; }
+}
+.app-skeleton {
+    background: linear-gradient(90deg, #eef1f6 0%, #f7f9fb 50%, #eef1f6 100%);
+    background-size: 200% 100%;
+    animation: app-shimmer 1.3s linear infinite;
+}
+
+/* The hatching that marks Friday and Saturday in the court-week strip. */
+.weekend-hatch {
+    background-image: repeating-linear-gradient(135deg, #fafbfd 0 6px, #f0f3f7 6px 7px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .app-skeleton { animation: none; }
+}
+
+/* ── Print ───────────────────────────────────────────────────────────────
+   A printed page is its content. The shell — sidebar, header, the page
+   ornament — stays on screen, as does every control marked `print:hidden`
+   (a case file's «طباعة ملخص القضية» prints the cover and the summary). */
+@media print {
+    #app-sidebar, .app-header-rule, .ornament-corner { display: none !important; }
+    body { background: #fff; }
+}

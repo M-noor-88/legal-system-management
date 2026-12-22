@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 430" width="1200" height="430" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<title id="t">Business cycle</title><desc id="d">A client leads to a litigation case or, for companies, a legal request. Cases have hearings and tasks. Fee contracts produce installments, invoices and receipts. A legal request can become a case.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5B6780"/></marker></defs>
+<rect x="1" y="1" width="1198" height="428" rx="16" fill="#FFFFFF" stroke="#C9D1E0"/>
+<text x="28" y="83" font-size="14" fill="#80640F" font-weight="600" text-anchor="start">Litigation</text>
+<text x="28" y="213" font-size="14" fill="#80640F" font-weight="600" text-anchor="start">Advisory</text>
+<text x="28" y="343" font-size="14" fill="#80640F" font-weight="600" text-anchor="start">Finance</text>
+<rect x="130" y="40" width="220" height="86" rx="10" fill="#F5F7FB" stroke="#C9D1E0" stroke-width="1.5"/>
+<text x="240.0" y="80.0" font-size="17" fill="#111d3c" font-weight="600" text-anchor="middle">Client</text>
+<text x="240.0" y="102.0" font-size="14" fill="#5B6780" font-weight="400" text-anchor="middle">Individual or company</text>
+<path d="M350 83H397" fill="none" stroke="#5B6780" stroke-width="1.75" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="400" y="40" width="220" height="86" rx="10" fill="#111d3c" stroke="#111d3c" stroke-width="1.5"/>
+<text x="510.0" y="80.0" font-size="17" fill="#FFFFFF" font-weight="600" text-anchor="middle">Case</text>
+<text x="510.0" y="102.0" font-size="14" fill="#D5DCEA" font-weight="400" text-anchor="middle">Parties · team · documents</text>
+<path d="M620 83H667" fill="none" stroke="#5B6780" stroke-width="1.75" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="670" y="40" width="220" height="86" rx="10" fill="#F5F7FB" stroke="#C9D1E0" stroke-width="1.5"/>
+<text x="780.0" y="80.0" font-size="17" fill="#111d3c" font-weight="600" text-anchor="middle">Hearings</text>
+<text x="780.0" y="102.0" font-size="14" fill="#5B6780" font-weight="400" text-anchor="middle">Schedule · minutes</text>
+<path d="M890 83H937" fill="none" stroke="#5B6780" stroke-width="1.75" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="940" y="40" width="220" height="86" rx="10" fill="#F5F7FB" stroke="#C9D1E0" stroke-width="1.5"/>
+<text x="1050.0" y="80.0" font-size="17" fill="#111d3c" font-weight="600" text-anchor="middle">Tasks &amp; closure</text>
+<text x="1050.0" y="102.0" font-size="14" fill="#5B6780" font-weight="400" text-anchor="middle">Follow-up · outcome</text>
+<rect x="130" y="170" width="220" height="86" rx="10" fill="#F5F7FB" stroke="#C9D1E0" stroke-width="1.5"/>
+<text x="240.0" y="210.0" font-size="17" fill="#111d3c" font-weight="600" text-anchor="middle">Company file</text>
+<text x="240.0" y="232.0" font-size="14" fill="#5B6780" font-weight="400" text-anchor="middle">Contacts · legal team</text>
+<path d="M350 213H397" fill="none" stroke="#5B6780" stroke-width="1.75" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="400" y="170" width="220" height="86" rx="10" fill="#111d3c" stroke="#111d3c" stroke-width="1.5"/>
+<text x="510.0" y="210.0" font-size="17" fill="#FFFFFF" font-weight="600" text-anchor="middle">Legal request</text>
+<text x="510.0" y="232.0" font-size="14" fill="#D5DCEA" font-weight="400" text-anchor="middle">Assign · review · approve</text>
+<path d="M620 213H667" fill="none" stroke="#5B6780" stroke-width="1.75" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="670" y="170" width="220" height="86" rx="10" fill="#F5F7FB" stroke="#C9D1E0" stroke-width="1.5"/>
+<text x="780.0" y="210.0" font-size="17" fill="#111d3c" font-weight="600" text-anchor="middle">Company contract</text>
+<text x="780.0" y="232.0" font-size="14" fill="#5B6780" font-weight="400" text-anchor="middle">Stage · renewal dates</text>
+<path d="M890 213H937" fill="none" stroke="#5B6780" stroke-width="1.75" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="940" y="170" width="220" height="86" rx="10" fill="#F5F7FB" stroke="#C9D1E0" stroke-width="1.5"/>
+<text x="1050.0" y="210.0" font-size="17" fill="#111d3c" font-weight="600" text-anchor="middle">Obligations</text>
+<text x="1050.0" y="232.0" font-size="14" fill="#5B6780" font-weight="400" text-anchor="middle">Recurring · reminders</text>
+<rect x="130" y="300" width="220" height="86" rx="10" fill="#F5F7FB" stroke="#C9D1E0" stroke-width="1.5"/>
+<text x="240.0" y="340.0" font-size="17" fill="#111d3c" font-weight="600" text-anchor="middle">Fee contract</text>
+<text x="240.0" y="362.0" font-size="14" fill="#5B6780" font-weight="400" text-anchor="middle">Client approval</text>
+<path d="M350 343H397" fill="none" stroke="#5B6780" stroke-width="1.75" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="400" y="300" width="220" height="86" rx="10" fill="#F5F7FB" stroke="#C9D1E0" stroke-width="1.5"/>
+<text x="510.0" y="340.0" font-size="17" fill="#111d3c" font-weight="600" text-anchor="middle">Installments</text>
+<text x="510.0" y="362.0" font-size="14" fill="#5B6780" font-weight="400" text-anchor="middle">VAT-aware schedule</text>
+<path d="M620 343H667" fill="none" stroke="#5B6780" stroke-width="1.75" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="670" y="300" width="220" height="86" rx="10" fill="#111d3c" stroke="#111d3c" stroke-width="1.5"/>
+<text x="780.0" y="340.0" font-size="17" fill="#FFFFFF" font-weight="600" text-anchor="middle">Tax invoice</text>
+<text x="780.0" y="362.0" font-size="14" fill="#D5DCEA" font-weight="400" text-anchor="middle">ZATCA Phase 1 QR</text>
+<path d="M890 343H937" fill="none" stroke="#5B6780" stroke-width="1.75" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="940" y="300" width="220" height="86" rx="10" fill="#F5F7FB" stroke="#C9D1E0" stroke-width="1.5"/>
+<text x="1050.0" y="340.0" font-size="17" fill="#111d3c" font-weight="600" text-anchor="middle">Receipt</text>
+<text x="1050.0" y="362.0" font-size="14" fill="#5B6780" font-weight="400" text-anchor="middle">Settles the chain</text>
+<path d="M240 126V167" fill="none" stroke="#5B6780" stroke-width="1.75" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M510 170V129" fill="none" stroke="#5B6780" stroke-width="1.75" stroke-linejoin="round" marker-end="url(#a)"/>
+<text x="522" y="153" font-size="13" fill="#80640F" font-weight="600" text-anchor="start">convert to case</text>
+<path d="M130 100H112V343H127" fill="none" stroke="#5B6780" stroke-width="1.75" stroke-linejoin="round" marker-end="url(#a)"/>
+</svg>

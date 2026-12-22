@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<title id="t">Legal Case Management System</title><desc id="d">Banner: litigation, corporate legal services, finance and a client portal for Saudi law firms.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5B6780"/></marker></defs>
+<rect x="1" y="1" width="1198" height="298" rx="16" fill="#111d3c" stroke="#C9D1E0"/>
+<g transform="translate(80 78) scale(6)" fill="none" stroke="#c9a227" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></g>
+<text x="280" y="130" font-size="46" fill="#FFFFFF" font-weight="700" text-anchor="start">Legal Case Management System</text>
+<text x="280" y="176" font-size="23" fill="#D5DCEA" font-weight="400" text-anchor="start">Litigation · Corporate legal services · Finance · Client portal</text>
+<text x="280" y="218" font-size="20" fill="#c9a227" font-weight="600" text-anchor="start">Built for Saudi law firms, in Arabic</text>
+</svg>

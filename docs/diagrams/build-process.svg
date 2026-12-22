@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 350" width="1200" height="350" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<title id="t">How the project was built</title><desc id="d">Analysis leads to design and decisions, then a sectioned roadmap. Each section is built with tests, checked by automated guardrails, and reviewed. Findings return to the roadmap.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5B6780"/></marker></defs>
+<rect x="1" y="1" width="1198" height="348" rx="16" fill="#FFFFFF" stroke="#C9D1E0"/>
+<rect x="40" y="40" width="320" height="86" rx="10" fill="#F5F7FB" stroke="#C9D1E0" stroke-width="1.5"/>
+<text x="200.0" y="80.0" font-size="17" fill="#111d3c" font-weight="600" text-anchor="middle">1 · Business analysis</text>
+<text x="200.0" y="102.0" font-size="14" fill="#5B6780" font-weight="400" text-anchor="middle">Scenarios · entities · roles</text>
+<rect x="440" y="40" width="320" height="86" rx="10" fill="#F5F7FB" stroke="#C9D1E0" stroke-width="1.5"/>
+<text x="600.0" y="80.0" font-size="17" fill="#111d3c" font-weight="600" text-anchor="middle">2 · Design</text>
+<text x="600.0" y="102.0" font-size="14" fill="#5B6780" font-weight="400" text-anchor="middle">ERD · lifecycles · mockups</text>
+<rect x="840" y="40" width="320" height="86" rx="10" fill="#111d3c" stroke="#111d3c" stroke-width="1.5"/>
+<text x="1000.0" y="80.0" font-size="17" fill="#FFFFFF" font-weight="600" text-anchor="middle">3 · Decisions + roadmap</text>
+<text x="1000.0" y="102.0" font-size="14" fill="#D5DCEA" font-weight="400" text-anchor="middle">Numbered, with the reason</text>
+<rect x="840" y="210" width="320" height="86" rx="10" fill="#F5F7FB" stroke="#C9D1E0" stroke-width="1.5"/>
+<text x="1000.0" y="250.0" font-size="17" fill="#111d3c" font-weight="600" text-anchor="middle">4 · Build by section</text>
+<text x="1000.0" y="272.0" font-size="14" fill="#5B6780" font-weight="400" text-anchor="middle">Migration → service → UI → tests</text>
+<rect x="440" y="210" width="320" height="86" rx="10" fill="#F5F7FB" stroke="#C9D1E0" stroke-width="1.5"/>
+<text x="600.0" y="250.0" font-size="17" fill="#111d3c" font-weight="600" text-anchor="middle">5 · Automated checks</text>
+<text x="600.0" y="272.0" font-size="14" fill="#5B6780" font-weight="400" text-anchor="middle">Tests · types · data invariants</text>
+<rect x="40" y="210" width="320" height="86" rx="10" fill="#111d3c" stroke="#111d3c" stroke-width="1.5"/>
+<text x="200.0" y="250.0" font-size="17" fill="#FFFFFF" font-weight="600" text-anchor="middle">6 · Human review</text>
+<text x="200.0" y="272.0" font-size="14" fill="#D5DCEA" font-weight="400" text-anchor="middle">Walkthrough · acceptance</text>
+<path d="M360 83H437" fill="none" stroke="#5B6780" stroke-width="1.75" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M760 83H837" fill="none" stroke="#5B6780" stroke-width="1.75" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M1000 126V207" fill="none" stroke="#5B6780" stroke-width="1.75" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M840 253H763" fill="none" stroke="#5B6780" stroke-width="1.75" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M440 253H363" fill="none" stroke="#5B6780" stroke-width="1.75" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M200 210V168H940V129" fill="none" stroke="#5B6780" stroke-width="1.75" stroke-linejoin="round" marker-end="url(#a)" stroke-dasharray="5 5"/>
+<text x="560" y="160" font-size="14" fill="#80640F" font-weight="600" text-anchor="middle">findings become new decisions</text>
+</svg>
